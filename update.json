@@ -1,9 +1,9 @@
 {
-  "version": "0.4.1",
-  "versionCode": 5,
+  "version": "0.5.0",
+  "versionCode": 6,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.4.1/controle-playground-0.4.1.apk",
-  "sha256": "af31822bd6372768cdcd6b1d13183f542e28fd13985cff437cb8505f3ca0ba78",
-  "sizeBytes": 202945,
-  "changelog": "Servidor Cloudflare ja preenchido na tela de login; campo continua editavel em Ajustes."
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.0/controle-playground-0.5.0.apk",
+  "sha256": "00a54a5ce071a307b20b73cd587bc15349e9732c02e338ca09031ed89aa10de9",
+  "sizeBytes": 813118,
+  "changelog": "Correção de paridade: o APK agora é o mesmo app que você usava — mesmo visual, telas, Cassino, Ranking, Coleção, Dados e Zen. Só o updater é diferente."
 }
