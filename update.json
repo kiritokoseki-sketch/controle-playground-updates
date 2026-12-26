@@ -1,9 +1,9 @@
 {
-  "version": "0.5.6",
-  "versionCode": 12,
+  "version": "0.5.7",
+  "versionCode": 13,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.6/controle-playground-0.5.6.apk",
-  "sha256": "f35d4f834266a8ecc65f0128be1fdb282018d66e0d7c591a8279927740d1828b",
-  "sizeBytes": 813118,
-  "changelog": "Contador único: sem aba separada — teu turno tu edita, turno do outro tu só lê, e a aposta mira o contador que está na tela."
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.7/controle-playground-0.5.7.apk",
+  "sha256": "c9804e55fe60c688a3a0c5f0394a42987853befe7dce85be5f30b0b0ed33e946",
+  "sizeBytes": 817214,
+  "changelog": "Leitura com a skin dele num contador só, aposta pronta antecipada fora do turno e sincronização bem mais leve."
 }
