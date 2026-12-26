@@ -1,9 +1,9 @@
 {
-  "version": "0.5.9",
-  "versionCode": 15,
+  "version": "0.5.10",
+  "versionCode": 16,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.9/controle-playground-0.5.9.apk",
-  "sha256": "a7f0e34718e2cee7cd3be640c0311e8cc21d1c967c2affcba3fd3f4bc2901ed8",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.10/controle-playground-0.5.10.apk",
+  "sha256": "f82efdcc92e74a39ccc571778c8789328ceac9c3291ca3e3a5d9e6c307d5dc76",
   "sizeBytes": 817214,
-  "changelog": "Amigo que entrou com o código aparece presente no Ranking na hora, sem precisar adicionar a primeira criança."
+  "changelog": "Registrar chegada que bate recorde de pico não tira mais XP do passe nem pontos do ranking."
 }
