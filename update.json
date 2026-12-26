@@ -1,9 +1,9 @@
 {
-  "version": "0.5.3",
-  "versionCode": 9,
+  "version": "0.5.4",
+  "versionCode": 10,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.3/controle-playground-0.5.3.apk",
-  "sha256": "347b02ad450d001434e0a9614f5391cda556d4857cc52675fdff209d7f672536",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.4/controle-playground-0.5.4.apk",
+  "sha256": "a43193bcfb8003cafa3e414209452bc22ffeee0d1647ffbcd272959d915c559e",
   "sizeBytes": 813118,
   "changelog": "Botões mais rápidos: sync em 1 viagem, menos espera de rede e gravação local fora do toque."
 }
