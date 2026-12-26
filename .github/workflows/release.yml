@@ -1,0 +1,86 @@
+name: Publicar release do APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - update.json
+      - releases/**
+      - .github/workflows/release.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decodificar APK e conferir manifesto
+        id: manifesto
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, sys
+
+          m = json.load(open("update.json", encoding="utf-8"))
+          version = str(m["version"])
+          tag = f"v{version}"
+          asset = f"controle-playground-{version}.apk"
+          expected_url = (
+              "https://github.com/kiritokoseki-sketch/"
+              f"controle-playground-updates/releases/download/{tag}/{asset}"
+          )
+          if m.get("apkUrl") != expected_url:
+              sys.exit(f"apkUrl fora do esperado: {m.get('apkUrl')}")
+          if m.get("package") != "br.gabriel.controleplayground":
+              sys.exit("package fora do esperado")
+          parts = sorted((pathlib.Path("releases") / tag).glob(f"{asset}.b64.part-*"))
+          if not parts:
+              sys.exit(f"nenhuma parte base64 em releases/{tag}")
+          encoded = b"".join(p.read_bytes() for p in parts)
+          raw = base64.b64decode(encoded, validate=False)
+          sha = hashlib.sha256(raw).hexdigest()
+          if sha != m["sha256"]:
+              sys.exit(f"SHA-256 nao confere: {sha} != {m['sha256']}")
+          if len(raw) != int(m["sizeBytes"]):
+              sys.exit(f"tamanho nao confere: {len(raw)} != {m['sizeBytes']}")
+          pathlib.Path(asset).write_bytes(raw)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"version={version}\n")
+              f.write(f"tag={tag}\n")
+              f.write(f"asset={asset}\n")
+              f.write(f"sha256={sha}\n")
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as f:
+              f.write(f"CHANGELOG={m.get('changelog', '')}\n")
+          print(f"OK {asset} sha256={sha} bytes={len(raw)}")
+          PY
+
+      - name: Criar ou atualizar a GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.manifesto.outputs.tag }}
+          VERSION: ${{ steps.manifesto.outputs.version }}
+          ASSET: ${{ steps.manifesto.outputs.asset }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ASSET" --clobber
+            gh release edit "$TAG" \
+              --title "Controle Playground $VERSION" \
+              --notes "$CHANGELOG"
+          else
+            gh release create "$TAG" "$ASSET" \
+              --target "$GITHUB_SHA" \
+              --title "Controle Playground $VERSION" \
+              --notes "$CHANGELOG"
+          fi
+          gh release view "$TAG" --json tagName,url,assets
