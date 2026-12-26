@@ -1,9 +1,9 @@
 {
-  "version": "0.5.8",
-  "versionCode": 14,
+  "version": "0.5.9",
+  "versionCode": 15,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.8/controle-playground-0.5.8.apk",
-  "sha256": "94269357b8ba0e4d42eef4eeff12b3e5831c89ec2c2b7ce306e724fb6561b0a8",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.9/controle-playground-0.5.9.apk",
+  "sha256": "a7f0e34718e2cee7cd3be640c0311e8cc21d1c967c2affcba3fd3f4bc2901ed8",
   "sizeBytes": 817214,
-  "changelog": "Cassino abre sem lagada, modo leitura sem espaçamento estranho e aba abre do topo."
+  "changelog": "Amigo que entrou com o código aparece presente no Ranking na hora, sem precisar adicionar a primeira criança."
 }
