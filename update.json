@@ -1,9 +1,9 @@
 {
-  "version": "0.5.7",
-  "versionCode": 13,
+  "version": "0.5.8",
+  "versionCode": 14,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.7/controle-playground-0.5.7.apk",
-  "sha256": "c9804e55fe60c688a3a0c5f0394a42987853befe7dce85be5f30b0b0ed33e946",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.8/controle-playground-0.5.8.apk",
+  "sha256": "94269357b8ba0e4d42eef4eeff12b3e5831c89ec2c2b7ce306e724fb6561b0a8",
   "sizeBytes": 817214,
-  "changelog": "Leitura com a skin dele num contador só, aposta pronta antecipada fora do turno e sincronização bem mais leve."
+  "changelog": "Cassino abre sem lagada, modo leitura sem espaçamento estranho e aba abre do topo."
 }
