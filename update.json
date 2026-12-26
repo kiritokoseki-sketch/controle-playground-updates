@@ -1,0 +1,9 @@
+{
+  "version": "0.4.0",
+  "versionCode": 4,
+  "package": "br.gabriel.controleplayground",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.4.0/controle-playground-0.4.0.apk",
+  "sha256": "59ca99be2ff23a9f790831fbceb8cce657c3d635398948b09dc11b5af139d80d",
+  "sizeBytes": 202945,
+  "changelog": "Updater dentro do app: aviso de versão nova, download e instalação sem baixar APK manualmente."
+}
