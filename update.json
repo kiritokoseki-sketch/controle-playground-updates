@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
-  "versionCode": 6,
+  "version": "0.5.2",
+  "versionCode": 8,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.0/controle-playground-0.5.0.apk",
-  "sha256": "00a54a5ce071a307b20b73cd587bc15349e9732c02e338ca09031ed89aa10de9",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.2/controle-playground-0.5.2.apk",
+  "sha256": "be27bad782ebb37af7da9c7a43f7714ab82edd651af6ed3667d13cb6a1809225",
   "sizeBytes": 813118,
-  "changelog": "Correção de paridade: o APK agora é o mesmo app que você usava — mesmo visual, telas, Cassino, Ranking, Coleção, Dados e Zen. Só o updater é diferente."
+  "changelog": "Corrige a tela preta ao abrir: o app volta a abrir normalmente."
 }
