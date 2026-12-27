@@ -1,9 +1,9 @@
 {
-  "version": "0.5.10",
-  "versionCode": 16,
+  "version": "0.5.11",
+  "versionCode": 17,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.10/controle-playground-0.5.10.apk",
-  "sha256": "f82efdcc92e74a39ccc571778c8789328ceac9c3291ca3e3a5d9e6c307d5dc76",
-  "sizeBytes": 817214,
-  "changelog": "Registrar chegada que bate recorde de pico não tira mais XP do passe nem pontos do ranking."
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.11/controle-playground-0.5.11.apk",
+  "sha256": "1703fc5a041501da3b005698ba915d6d23411b107876a6f63a501a9d59db6447",
+  "sizeBytes": 829502,
+  "changelog": "Wendell chegou: o amigo agora tem nome. Novo item no gacha: 25 fotos de perfil equipáveis (Sobrinho e Tio), retrato desenhado por código, aparece no pódio, perfil, contador em leitura, Cassino e widget. Coleção com filtro/preview/equipar, secreto continua ??? até sair."
 }
