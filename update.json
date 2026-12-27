@@ -1,9 +1,9 @@
 {
-  "version": "0.5.13",
-  "versionCode": 19,
+  "version": "0.5.14",
+  "versionCode": 20,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.13/controle-playground-0.5.13.apk",
-  "sha256": "a9f9d51ad1e5bc07558998332f17f740648d816f34552e0825e458cdff486046",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.14/controle-playground-0.5.14.apk",
+  "sha256": "9e990c56c272af13f512c706920bbd15b055a62633d5dee5dc348d915b2d47fa",
   "sizeBytes": 833598,
-  "changelog": "Updater imune a cache: verificação manual sempre busca o manifesto fresco (sem cache do GitHub, sem snooze e sem ser descartada), pra nunca dizer que já está na mais nova logo depois de publicar versão nova."
+  "changelog": "Correção de identidade e Ranking: Wendell e Gabriel com nome e pontos certos nos dois aparelhos."
 }
