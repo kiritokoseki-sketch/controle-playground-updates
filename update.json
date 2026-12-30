@@ -1,9 +1,9 @@
 {
-  "version": "0.5.16",
-  "versionCode": 22,
+  "version": "0.5.17",
+  "versionCode": 23,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.16/controle-playground-0.5.16.apk",
-  "sha256": "a320cb20ca6682b14f391d0a456f1a7e61d4847def4f1e49a32684c03364f405",
-  "sizeBytes": 841790,
-  "changelog": "Updater sem silêncio: verificar mostra buscando, encontrada, já está na mais nova com versão instalada × servidor, ou erro com tentar de novo. Segunda fonte confirma manifesto quando o cache do GitHub serve versão velha."
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.17/controle-playground-0.5.17.apk",
+  "sha256": "8559829cafd0e637ce5c1a54296dc46d7cbfe5433f996c23c58e6ef3dc4e175d",
+  "sizeBytes": 849982,
+  "changelog": "Troca de turno numa marcação só: Gabriel cobre quarta e folga quinta, Wendell folga quarta e cobre quinta, sincronizado nos dois aparelhos, com prévia, desfazer e conflito explícito sem sobrescrever exceção manual."
 }
