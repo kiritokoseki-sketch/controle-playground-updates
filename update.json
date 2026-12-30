@@ -1,9 +1,9 @@
 {
-  "version": "0.5.15",
-  "versionCode": 21,
+  "version": "0.5.16",
+  "versionCode": 22,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.15/controle-playground-0.5.15.apk",
-  "sha256": "7a50ec72a5f0b84e99e405f0180d682ce63863a5dc853c1ab9fb518a2045b3c8",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.16/controle-playground-0.5.16.apk",
+  "sha256": "a320cb20ca6682b14f391d0a456f1a7e61d4847def4f1e49a32684c03364f405",
   "sizeBytes": 841790,
-  "changelog": "Apostas corrigidas: prontas nas faixas certas (Loucura nunca abaixo de 8x), proposta travada sem recálculo silencioso, odds da base geral declarada sem inventar, bilhete óbvio e liquidação conferida. Atualizem os dois aparelhos e abram o app."
+  "changelog": "Updater sem silêncio: verificar mostra buscando, encontrada, já está na mais nova com versão instalada × servidor, ou erro com tentar de novo. Segunda fonte confirma manifesto quando o cache do GitHub serve versão velha."
 }
