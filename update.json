@@ -1,9 +1,9 @@
 {
-  "version": "0.5.14",
-  "versionCode": 20,
+  "version": "0.5.15",
+  "versionCode": 21,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.14/controle-playground-0.5.14.apk",
-  "sha256": "9e990c56c272af13f512c706920bbd15b055a62633d5dee5dc348d915b2d47fa",
-  "sizeBytes": 833598,
-  "changelog": "Correção de identidade e Ranking: Wendell e Gabriel com nome e pontos certos nos dois aparelhos."
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.15/controle-playground-0.5.15.apk",
+  "sha256": "7a50ec72a5f0b84e99e405f0180d682ce63863a5dc853c1ab9fb518a2045b3c8",
+  "sizeBytes": 841790,
+  "changelog": "Apostas corrigidas: prontas nas faixas certas (Loucura nunca abaixo de 8x), proposta travada sem recálculo silencioso, odds da base geral declarada sem inventar, bilhete óbvio e liquidação conferida. Atualizem os dois aparelhos e abram o app."
 }
