@@ -1,9 +1,9 @@
 {
-  "version": "0.5.18",
-  "versionCode": 24,
+  "version": "0.5.19",
+  "versionCode": 25,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.18/controle-playground-0.5.18.apk",
-  "sha256": "2dd4c8b30521060604073e2d37d22fe4ebb21345c974360b3b2687914b08a498",
-  "sizeBytes": 849982,
-  "changelog": "Chegadas agora são só crianças novas em todas as mesas e condições — quem voltou conta separado como voltaram e nunca soma nas chegadas. Aposta perdida pela conta antiga é reliquidada uma vez pelas novas: se a faixa bate, o prêmio fica aguardando coleta no Cassino."
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.19/controle-playground-0.5.19.apk",
+  "sha256": "423cdaa808bd212d45cbb1a5bfa0b5f094508c9d9b141373f32cec78432c597a",
+  "sizeBytes": 854078,
+  "changelog": "Chegadas são só crianças novas em todas as mesas, prontas e condições — voltaram, saídas temporárias e total de entradas aparecem separados, nunca como chegada. Aposta liquidada pela conta antiga é corrigida uma vez pelas novas, com prêmio aguardando coleta no Cassino quando a faixa bate."
 }
