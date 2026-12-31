@@ -1,9 +1,9 @@
 {
-  "version": "0.5.20",
-  "versionCode": 26,
+  "version": "0.5.21",
+  "versionCode": 27,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.20/controle-playground-0.5.20.apk",
-  "sha256": "a874df0e196eaebf37545c29774f4f945d3e36d1dbb35621c32a521e031a8cd2",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.21/controle-playground-0.5.21.apk",
+  "sha256": "9b2c36c8b53ab7ed327fd3e21f6490a1c29d0f7d741d0f7735fc6e55b47cf185",
   "sizeBytes": 854078,
-  "changelog": "Correção urgente: Ranking e Coleção voltam a abrir e o saldo real reaparece — a reliquidação das apostas antigas não trava mais a carteira. Se a sincronização falhar, as telas abrem com os últimos dados bons, com explicação e botão Tentar de novo."
+  "changelog": "Pódio do mês agora mostra o título equipado de cada um sob o nome — Gabriel e Wendell, nos dois aparelhos. Sem título equipado, nenhum selo aparece."
 }
