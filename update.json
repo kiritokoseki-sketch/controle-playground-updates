@@ -1,9 +1,9 @@
 {
-  "version": "0.5.17",
-  "versionCode": 23,
+  "version": "0.5.18",
+  "versionCode": 24,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.17/controle-playground-0.5.17.apk",
-  "sha256": "8559829cafd0e637ce5c1a54296dc46d7cbfe5433f996c23c58e6ef3dc4e175d",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.18/controle-playground-0.5.18.apk",
+  "sha256": "2dd4c8b30521060604073e2d37d22fe4ebb21345c974360b3b2687914b08a498",
   "sizeBytes": 849982,
-  "changelog": "Troca de turno numa marcação só: Gabriel cobre quarta e folga quinta, Wendell folga quarta e cobre quinta, sincronizado nos dois aparelhos, com prévia, desfazer e conflito explícito sem sobrescrever exceção manual."
+  "changelog": "Chegadas agora são só crianças novas em todas as mesas e condições — quem voltou conta separado como voltaram e nunca soma nas chegadas. Aposta perdida pela conta antiga é reliquidada uma vez pelas novas: se a faixa bate, o prêmio fica aguardando coleta no Cassino."
 }
