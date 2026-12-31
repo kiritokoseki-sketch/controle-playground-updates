@@ -1,9 +1,9 @@
 {
-  "version": "0.5.19",
-  "versionCode": 25,
+  "version": "0.5.20",
+  "versionCode": 26,
   "package": "br.gabriel.controleplayground",
-  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.19/controle-playground-0.5.19.apk",
-  "sha256": "423cdaa808bd212d45cbb1a5bfa0b5f094508c9d9b141373f32cec78432c597a",
+  "apkUrl": "https://github.com/kiritokoseki-sketch/controle-playground-updates/releases/download/v0.5.20/controle-playground-0.5.20.apk",
+  "sha256": "a874df0e196eaebf37545c29774f4f945d3e36d1dbb35621c32a521e031a8cd2",
   "sizeBytes": 854078,
-  "changelog": "Chegadas são só crianças novas em todas as mesas, prontas e condições — voltaram, saídas temporárias e total de entradas aparecem separados, nunca como chegada. Aposta liquidada pela conta antiga é corrigida uma vez pelas novas, com prêmio aguardando coleta no Cassino quando a faixa bate."
+  "changelog": "Correção urgente: Ranking e Coleção voltam a abrir e o saldo real reaparece — a reliquidação das apostas antigas não trava mais a carteira. Se a sincronização falhar, as telas abrem com os últimos dados bons, com explicação e botão Tentar de novo."
 }
